@@ -1,0 +1,13 @@
+name = "gastownhall-discord-bot"
+main = "src/index.ts"
+compatibility_date = "2025-01-15"
+
+[[kv_namespaces]]
+binding = "VERIFIED_USERS"
+id = "REPLACE_WITH_NAMESPACE_ID"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[observability]
+enabled = true
